@@ -1,1 +1,1 @@
-![espresso_test](Android_App_with_Appengine_MapReduce/expresso_test.gif)
+[[https://github.com/yingchenyingchen/Android_App_with_Appengine_MapReduce/expresso_test.gif|alt=octocat]]
