@@ -1,1 +1,1 @@
-![alt tag](https://wwww.github.com/yingchenyingchen/Android_App_with_Appengine_MapReduce/expresso_test.gif)
+![espresso_test](Android_App_with_Appengine_MapReduce/expresso_test.gif)
